@@ -1,0 +1,32 @@
+# Sistema de Cadastro de Alunos
+
+Projeto desenvolvido como parte do curso de **Análise e Desenvolvimento de Sistemas** (Universidade Cruzeiro do Sul).
+
+## 🎯 Objetivo
+
+Criar uma aplicação web simples que permita o cadastro, listagem e exclusão de alunos, utilizando HTML, CSS e JavaScript puro.
+
+## 🧰 Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage (armazenamento local)
+
+## 🔧 Funcionalidades
+
+- Adicionar novo aluno
+- Listar alunos cadastrados
+- Excluir alunos da lista
+
+## 📷 Preview
+
+(Insira aqui uma imagem ou gif do funcionamento do sistema, se quiser)
+
+## 📌 Status do Projeto
+
+🚧 Em desenvolvimento – funcionalidades básicas implementadas.
+
+## 👨‍💻 Autor
+
+[Seu Nome] – [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
